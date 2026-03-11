@@ -1,9 +1,9 @@
 # Roadmap
 
 ## Court terme
-- Stabiliser les mécaniques de combat (friendly fire, stamina, rythme IA)
-- Consolider la page bestiaire
+- Stabilisation gameplay (friendly fire, stamina, rythme)
+- Consolidation du bestiaire visuel
 
 ## Moyen terme
-- Enrichir le contenu (nouveaux héros/familles)
-- Continuer les itérations UX/UI
+- Enrichissement contenu (nouvelles familles/héros)
+- Améliorations UX/UI

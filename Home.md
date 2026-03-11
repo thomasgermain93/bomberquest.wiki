@@ -1,12 +1,16 @@
 # BomberQuest Wiki
 
-Bienvenue sur le wiki de **BomberQuest**.
+Bienvenue sur le wiki officiel de **BomberQuest**.
 
-## Navigation
+## Démarrage rapide
 - [Gameplay](Gameplay)
 - [Héros](Heroes)
 - [Bestiaire](Bestiary)
+- [Notes d’équilibrage](Balancing-Notes)
+- [Architecture](Architecture)
+- [FAQ](FAQ)
+- [Contribuer](Contributing)
 - [Roadmap](Roadmap)
 
-## Objectif
-Ce wiki centralise les infos gameplay, équilibrage et contenu du jeu.
+## Principe
+Ce wiki sert de source de vérité produit/game design en complément des issues et PR GitHub.

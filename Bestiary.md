@@ -1,10 +1,11 @@
 # Bestiaire
 
 ## But
-Lister les familles et héros avec leurs visuels actuels:
-- icône
-- sprite
-- portrait
+Centraliser les familles/héros avec leurs visuels actuels:
+- Icône
+- Sprite
+- Portrait
 
-## Règle
-Le bestiaire doit montrer des aperçus réels et un fallback propre si un asset est manquant.
+## Qualité d’affichage
+- Fallback propre si asset manquant/invalide
+- Pas de dépendance UX à un simple path texte

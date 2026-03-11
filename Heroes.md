@@ -7,7 +7,7 @@
 - Legendary
 
 ## Visuels
-- Les previews wiki doivent refléter le rendu in-game (pas les assets marketing).
+Le rendu affiché dans le wiki doit refléter le rendu réel in-game (pas les assets marketing).
 
-## Notes
-- Les portraits sont orientés "visage" quand applicable.
+## Portraits
+Les portraits privilégient un cadrage visage quand disponible.
