@@ -9,3 +9,4 @@
 - [FAQ](FAQ)
 - [Contribuer](Contributing)
 - [Roadmap](Roadmap)
+- [Admin Seed Tool](Admin-Seed-Tool)
